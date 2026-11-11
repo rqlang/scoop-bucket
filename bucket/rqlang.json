@@ -1,12 +1,12 @@
 {
-  "version": "0.8.1",
+  "version": "0.9.0",
   "description": "Manage and execute HTTP requests defined in .rq files",
   "homepage": "https://github.com/rqlang/rq",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/rqlang/rq/releases/download/0.8.1/rq-windows-x86_64.exe#/rq.exe",
-      "hash": "bf5d2f62e9dcbe81e1fa89c22e55e2edd30d0c851338da4d2382a6845ae05973"
+      "url": "https://github.com/rqlang/rq/releases/download/0.9.0/rq-windows-x86_64.exe#/rq.exe",
+      "hash": "9f338df7ef1b09c1d2319cf63f7bc9fabf2c19b40705ce774f050e7839d46e40"
     }
   },
   "bin": "rq.exe"
